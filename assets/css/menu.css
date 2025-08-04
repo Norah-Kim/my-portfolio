@@ -1,0 +1,1192 @@
+@charset "UTF-8";
+
+/* ============================= 
+common
+==============================*/
+
+
+:root {
+    --bg-main: #EBD9D9;          
+    --bg-section-light: #F5F4EF; 
+    --bg-section-accent: #D6CEC3; 
+    --mainblack: #2A2A2A;
+    --green :#8AA6A4;
+    --darkgreen: #3A554F;
+    --lightpink:#F6E5E7;
+    --gray: #F7F7F7; 
+    --background: #FDFEF8;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 
+    'klee one',
+     Arial,
+     sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    color: var(--mainblack);
+    /*background-color: #f7f0f0;*/
+    background-color: #fefaf5;
+    line-height: 1.5;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+html, body {
+  height: auto;
+  min-height: 100%;
+}
+
+/* ============================= 
+header
+==============================*/
+
+.nav {
+   background-image: url(../images/nav_back.png);
+    background-size: contain;
+      background-color:#FDFEF8;
+    padding: 31px;
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 200;
+    transform: translateX(-100%);
+    transition: transform 0.4s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     justify-content: flex-start;  
+    padding-top: 10px; 
+}
+
+.nav__btn {
+   width: 32px;
+    height: 32px;
+    margin-left: 83.8%;
+}
+
+.nav__list {
+     color: #472A0F;
+    font-family: Oswald;
+    font-size: 2.4rem;
+    font-weight: 500;
+    line-height: normal;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+     margin-top: 10px; 
+}
+
+.nav__item {
+    margin-top: 30px;
+}
+
+/* .nav.active表示 */
+
+.nav.active {
+    transform: translateX(0);
+}
+
+.header__btn {
+    width: 66px;
+    height: 66px;
+    position: fixed;
+    top: 500px;
+    right: 6.2%;
+    z-index: 300;
+}
+
+
+/* article tab */
+@media screen and (min-width: 767px){
+    .nav {
+        display: none;
+    }
+
+    .header__btn {
+        display: none;
+    }
+}/* tablet 767px */
+
+/* article pc */
+@media screen and (min-width: 1025px) {
+    .nav {
+        display: none;
+    }
+
+    .header__btn {
+        display: none;
+    }
+}/* pc 1025px */
+
+.header__logo img {
+    width: 500px;
+    height: auto;
+    object-fit:contain;
+}
+
+.header__btn {
+    width: 66px;
+    height: 66px;
+    position: fixed;
+    top: 500px;
+    right: 6.2%;
+    z-index: 300;
+}
+
+/* ============================= 
+article header
+==============================*/
+
+
+.article__header {
+    width: 100%;
+    height: 596px;
+    background-image: url(../images/mainPc.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+     position: relative;
+     z-index: 1; 
+    
+}
+
+.article__item {
+    padding: 27px 0 0 31px;
+}
+
+.article__topic {
+    width: 100%;
+    height: 387px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.article__topic img {
+    width: 500px;
+    height: 350px;
+    margin: 10px -3.5%;
+}
+
+.article__nav {
+    display: none;
+}
+
+.article__menu {
+    padding: 30px 20.2% 43px;
+}
+
+ .open, .dayoff {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #FDFEF8;
+  font-family: Oswald;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-top: 7px;
+}
+
+    .open,
+    .dayoff {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+
+.lead {
+    width: 100%;
+    height: 210px;
+    background-color: var(--darkgreen);
+      position: relative;       
+    z-index: 2; 
+}
+
+
+.lead__title {
+    display: inline-block;
+    width: 100%;
+    margin: 39px auto 0;
+    color: #FDFEF8;
+    text-align: center;
+    font-family: "Klee One";
+    font-size: 1.7rem;
+}
+
+.lead__name {
+    display: inline-block;
+    width: 100%;
+    margin: 45px auto;
+    color: #FDFEF8; 
+    text-align: center;
+    font-family: "Klee One";
+    font-size: 2.1rem;
+    position: relative;
+}
+
+.lead__name::before {
+    content: '';
+    width: 85%;
+    height: 1.5px;
+    background-color: #FDFEF8;
+    display: block;
+    position: absolute;
+    left: 20px;
+    top: -30px;
+}
+
+.lead__name::after {
+    content: "";
+    width: 85%;
+    height: 1.5px;
+    background-color: #FDFEF8;
+    display: block;
+    position: absolute;
+    left: 20px;
+    top: 50px;
+}
+
+/* article pc */
+
+@media screen and (min-width: 1025px) {
+    .article__header {
+        width: 100%;
+        height: 596px;
+    }
+
+     .article__item {
+        padding: 15px 0 0 0;
+        display: flex;
+    }
+
+    
+    .article__topic {
+        width: 80.1%;
+        height: 550px;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .article__topic picture {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    }
+
+    .article__topic img {
+        width: 100%;
+        max-width: 1300px;
+        height: auto;
+        }
+
+      .article__nav {
+        display: block;
+        margin-bottom: 95px;
+        }
+
+     .article__menu {
+        padding: 32px 45px;
+        }
+
+     .article__item {
+        margin-top: 10px;
+        }
+
+      .article__item a {
+        color: #FDFEF8;
+        font-family: Oswald;
+        font-size: 2rem;
+        font-weight: 500;
+     }
+
+    .open__title {
+        position: relative;
+    }
+    
+    .open__title::before {
+        content: '';
+        width: 202px;
+        height: 1px;
+        color: #FDFEF8;
+        display: block;
+        position: absolute;
+        top: -48px;
+    }
+
+    .open__title,
+    .open__item,
+    .dayoff__title,
+    .dayoff__item {
+        color: #FDFEF8;
+        font-family: Oswald;
+        font-size: 1.6rem;
+        margin-top: 10px;
+    }
+
+    .lead {
+        width: 100%;
+        height: 301px;
+        background-color: var(--darkgreen);
+    }
+
+      .lead__title {
+        margin: 82px auto 0;
+        font-size: 1.6rem;
+    }
+
+     .lead__name {
+        margin: 49px auto 112px;
+        font-size: 2.4rem;
+    }
+
+    
+    .lead__name::before {
+        content: '';
+        width: 42%;
+        height: 1px;
+        background-color: #FDFEF8;
+        display: block;
+        position: absolute;
+        left: 28%;
+        top: -27px;
+    }
+
+     .lead__name::after {
+        content: '';
+        width: 42%;
+        height: 1px;
+        background-color: #FDFEF8;
+        display: block;
+        position: absolute;
+        left: 28%;
+        top: 55px;
+    }
+
+}/* pc 1025px */
+
+/* ============================= 
+MENU
+==============================*/
+
+.section--menu {
+  padding: 80px 20px;
+  background-color: #fefaf5;
+  text-align: center;
+}
+
+
+.menu__title {
+    color: var(--brown, #7E6D6D);
+    text-align: center;
+    font-family: Oswald;
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.menu__titleJp {
+     color: var(--brown, #7E6D6D);
+      text-align: center;
+  font-size: 2rem;
+  font-family: "Klee One", serif;
+  color: var(--brown);
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+
+.drink__row:first-of-type {
+  margin-top: 130px;
+}
+
+.menu__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+.menu__img img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border-radius: 50px;
+  object-fit: cover;    
+  margin: 0 auto;
+  display: block;
+}
+
+
+.menu__maintxt {
+    margin-top: 2px;  
+    margin-left: 35px;
+  font-size: 1.8rem;
+  font-family: "Klee One", serif;
+  color: #333;
+  line-height: 1.8;
+  text-align: center;
+  padding: 0 12px;
+}
+
+.menu__txtStrong{
+   margin-top: 24px;  
+   margin-left: 35px;
+  font-size: 1.8rem;
+  font-family: "Klee One", serif;
+  color: #333;
+  line-height: 1.8;
+  text-align: center;
+  padding: 0 12px;
+}
+
+.brunch__price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #7E6D6D;
+  margin-top: 8px;
+  font-family: "Klee One", serif;
+}
+
+/* menu tablet */
+@media screen and (min-width: 767px) {
+    .section--menu {
+        padding: 81px 0 27px;
+    }
+
+    .menu__item {
+        padding: 0 143px;
+    } 
+
+    .menu__title {
+        font-size: 2.7rem;
+    }
+
+    .menu__titleJp {
+        font-size: 1.9rem;
+        margin-top: 10px;
+    }
+
+    .menu__img {
+        margin: 48px auto;
+        padding: 0 143px;
+    }
+
+    .menu__content {
+        padding: 0 143px;
+    }
+
+    .menu__mainimg {
+        margin: 108px auto 0;
+        padding: 0 107px;
+    }
+}/* tablet 767px */
+
+/* Menu pc */
+@media screen and (min-width: 1025px) {
+    .section--menu{
+        padding: 120px 255px 0;
+    }
+ 
+   .menu__body {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+    .menu__title {
+        font-size: 3.2rem;
+        font-weight: 500;
+        text-align: left;
+    }
+ 
+    .menu__titleJp {
+        font-size: 2.2rem;
+        text-align: left;
+    }
+
+    .menu__img {
+         flex: 1;
+    }    
+    
+    .menu__content {
+    flex: 1;
+    padding-left: 40px;
+     margin-top: 170px; 
+  }
+
+   .menu__maintxt {
+    text-align: left;
+  }
+
+  .menu__txtStrong {
+     text-align: left;
+  }
+
+ .menu__img {
+    margin: 100px auto;
+    padding: 10px 20px;
+  }
+  .menu__img img {
+    max-width: 480px;   
+    height: auto;
+    margin: 10px auto;
+  }
+
+
+}
+
+
+/* ============================= 
+Menu - Drink
+==============================*/
+
+.drink__block:nth-of-type(odd) {
+  background-color:#fefaf5;
+}
+
+.drink__block:nth-of-type(even) {
+  background-color: #f7f1ed;
+}
+
+.section-divider {
+  width: 80%;
+  height: 1px;
+  background-color: #ccc;
+  margin: 60px auto;
+  opacity: 0.6;
+}
+
+.drink__block {
+  padding: 80px 20px;
+}
+
+.section--drink {
+  padding: 60px 20px;
+  background-color: #fefaf5;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.drink__block {
+  padding: 80px 20px;
+  transition: background-color 0.3s ease;
+}
+
+
+.drink__mainTitle {
+  color: var(--brown, #7E6D6D);
+    text-align: center;
+    font-family: Oswald;
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.drink__titleJp {
+     color: var(--brown, #7E6D6D);
+    text-align: center;
+    font-family: "Klee One", serif;
+    font-size: 1.8rem;
+     margin-top: 8px;
+}
+
+.drink__desc {
+  font-size: 1.7rem;
+  line-height: 1.7;
+  color: #555;
+  font-family: "Klee One", serif;
+}
+
+
+.drink__row {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.drink__row.reverse {
+  flex-direction: row-reverse;
+}
+
+.drink__image {
+  flex: 1 1 45%;
+  width: 100%;
+  max-width: 390px;
+  height: auto;
+  border-radius: 80px;
+  object-fit: cover;    
+  margin: 0 auto;
+  display: block;
+}
+
+.drink__image img {
+  width: 100%;
+  max-width: 300px;      /* ✅ 크기 제한 */
+  aspect-ratio: 1 / 1;   /* ✅ 정사각형 유지 */
+  height: auto;
+  border-radius: 50%;    /* ✅ 완전한 원형 */
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.drink__text {
+  flex: 1 1 45%;
+}
+
+.drink__title {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+  font-family: "Klee One", serif;
+}
+
+.drink__desc {
+  font-size: 1.4rem;
+  line-height: 1.7;
+  color: #555;
+  font-family: "Klee One", serif;
+}
+
+.drink__price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #7E6D6D;
+  margin-top: 10px;
+  font-family: "Klee One", serif;
+}
+
+/* menu tablet */
+@media screen and (max-width: 767px) {
+  .drink__row,
+  .drink__row.reverse {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .drink__title {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .drink__titleJp {
+        font-size: 1.9rem;
+        margin-top: 10px;
+    }
+
+  .drink__desc {
+    font-size: 1.7rem;
+    text-align: center;
+  }
+
+    .drink__row.reverse {
+    flex-direction: column-reverse;
+  }
+}
+
+/* menu pc */
+@media screen and (min-width: 1025px) {
+  .drink__row,
+  .drink__row.reverse {
+    flex-direction: row;
+    gap: 32px;
+  }
+
+  .drink__mainTitle {
+  color: var(--brown, #7E6D6D);
+    text-align: center;
+    font-family: Oswald;
+    font-size: 3.2rem;
+    font-weight: 500;
+}
+
+.drink__titleJp {
+     color: var(--brown, #7E6D6D);
+    text-align: center;
+    font-family: "Klee One", serif;
+    font-size:  2.2rem;
+     margin-top: 8px;
+}
+
+
+  .drink__image,
+  .drink__text {
+    flex: 1 1 50%;
+  }
+
+  .drink__title {
+    font-size: 1.7rem;
+  }
+}
+
+/*  PC 1025px */
+@media screen and (min-width: 1025px) {
+  .drink__row,
+  .drink__row.reverse {
+    flex-direction: row;
+    gap: 60px;
+  }
+
+  .drink__image,
+  .drink__text {
+    flex: 1 1 45%;
+  }
+
+  .drink__title {
+    font-size: 2rem;
+  }
+
+    .drink__desc {
+     font-size: 1.7rem;
+  line-height: 1.9;
+  color: #555;
+  font-family: "Klee One", serif;
+  }
+}
+
+/* ============================= 
+Menu - Brunch
+==============================*/ 
+
+  .section--brunch {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #fefaf5;
+  margin-bottom: 120px;
+}
+
+.brunch__mainTitle {
+ color: var(--brown, #7E6D6D);
+    text-align: center;
+    font-family: Oswald;
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.brunch__TitleJp {
+   color: var(--brown, #7E6D6D);
+      text-align: center;
+  font-size: 2rem;
+  font-family: "Klee One", serif;
+  color: var(--brown);
+  margin-top: 8px;
+  margin-bottom: 50px;
+}
+
+.brunch__item:first-of-type {
+  margin-top: 70px;
+}
+
+.brunch__item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.brunch__image {
+  flex: 1 1 40%;
+}
+
+.brunch__image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.brunch__text {
+  flex: 1 1 60%;
+}
+
+.brunch__title {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+  font-family: "Klee One", serif;
+}
+
+.brunch__desc {
+ font-size: 1.7rem;
+  line-height: 1.7;
+  color: #555;
+  font-family: "Klee One", serif;
+}
+
+/* Brunch phone */
+@media screen and (max-width: 767px) {
+  .brunch__item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .brunch__title {
+    font-size: 1.6rem;
+  }
+
+  .brunch__desc {
+    font-size: 1.7rem;
+  }
+}
+
+/*  tablet 767px */
+@media screen and (min-width: 767px) {
+  .brunch__item {
+    gap: 24px;
+  }
+
+  .brunch__title {
+    font-size: 1.7rem;
+  }
+
+  .brunch__desc {
+    font-size: 1.3rem;
+  }
+}
+
+/* PC 1025px */
+@media screen and (min-width: 1025px) {
+  
+  .brunch__item:first-of-type {
+  margin-top: 70px;
+}
+
+  
+  .brunch__item {
+    gap: 120px;
+  }
+
+  .brunch__title {
+    font-size: 2rem;
+  }
+
+  .brunch__desc {
+   font-size: 1.7rem;
+  line-height: 1.7;
+  color: #555;
+  font-family: "Klee One", serif;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================= 
+footer
+==============================*/
+.footer {
+    background-color: var(--darkgreen);
+    padding: 58px 51px 0;
+}
+
+.footer__img {
+     background-color: var(--darkgreen);
+      width: 100%;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.footer__img img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.footer__nav {
+    padding: 30px 10px;
+    text-align: center;
+}
+
+.footer__items {
+    margin-top: 15px;
+}
+
+.footer__items a {
+    color: var(--gray, #D9D9D9);
+    font-family: Oswald;
+    text-align: center;
+    font-size: 1.9rem;
+    font-weight: 500;
+}
+
+.copy {
+    text-align: center;
+  margin-top: 40px;
+  font-size: 1.3rem;
+  color: var(--gray);
+  padding-bottom: 40px;
+}
+
+/* footer tablet */
+@media screen and (min-width: 767px) {
+   .footer {
+    background-color: var(--darkgreen);
+    padding: 40px 20px;
+    
+  }
+
+  .footer__img {
+    background-color: var(--darkgreen);
+    width: 120px;
+    height: auto;   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .footer__img img {
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  
+    .footer__logo::after {
+        content: '';
+        width: 1px;
+        height: 174px;
+        background-color: #F5F5F5;
+        display: block;
+        position: absolute;
+        left: 285px;
+        top: -121px;
+    }
+
+    .copy {
+        margin-top: 10px;
+        text-align: left;
+        padding: 0 0 2px;
+    }
+}
+/* tablet 767px */
+
+/* footer pc */
+@media screen and (min-width: 1025px) {
+    .footer {
+        padding: 54px 103px;
+    }
+
+    .footer__group {
+        display: flex;
+        width: 100%;
+        height: 208px;
+        align-items: center;
+    }
+
+    .footer__img {
+        margin: 25px auto 10px;
+        width: 350px;
+        height: 251px;
+    }
+
+    .footer__logo {
+        margin-right: 160px;
+        position: relative;
+    }
+
+        .footer__logo::after {
+          content: '';
+        width: 1px;
+        height: 230px;
+        background-color: #F5F5F5;
+        position: absolute;
+        top: 50%;
+        left: 130%;
+        transform: translateY(-50%);
+    }
+
+    
+    .footer__nav {
+          display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;  /* ✅ 왼쪽 정렬 */
+            padding: 30px 0;              /* ✅ 기존 padding 제거 또는 줄임 */
+            gap: 20px;                    /* 원하는 간격으로 조정 */
+            text-align: left;
+            margin-top: 20px;
+    }
+    .copy {
+        margin-top: 10px;
+        text-align: left;
+        padding: 0 0 2px;
+    }
+
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
